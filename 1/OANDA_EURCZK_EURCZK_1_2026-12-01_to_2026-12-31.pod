@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "EUR_CZK",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_EURCZK_EURCZK_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_EURCZK_EURCZK_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 962,
+  "first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 24.37995,
+    "high": 24.37995,
+    "low": 24.3739,
+    "close": 24.3798,
+    "volume": 62
+  },
+  "last_candle": {
+    "time": 1796141220,
+    "Time": "2026-12-01T16:07:00.000000000Z",
+    "open": 24.3526,
+    "high": 24.35295,
+    "low": 24.3525,
+    "close": 24.35285,
+    "volume": 39
+  },
+  "csv_file": "OANDA_EURCZK_EURCZK_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 962,
+  "csv_first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 24.37995,
+    "high": 24.37995,
+    "low": 24.3739,
+    "close": 24.3798,
+    "volume": 62
+  },
+  "csv_last_candle": {
+    "time": 1796141220,
+    "Time": "2026-12-01T16:07:00.000000000Z",
+    "open": 24.3526,
+    "high": 24.35295,
+    "low": 24.3525,
+    "close": 24.35285,
+    "volume": 39
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T16:08:20.000000000Z",
+  "generated_at": "2026-12-01T16:08:20.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T16:08:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
